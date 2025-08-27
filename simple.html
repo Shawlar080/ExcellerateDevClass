@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- SEO and Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about web development basics including HTML, CSS, and JavaScript. Perfect for beginners starting their coding journey.">
+    <meta name="keywords" content="web development, HTML, CSS, JavaScript, coding, beginner, tutorial">
+    <meta name="author" content="Your Name">
+    
+    <!-- Page Title for SEO -->
+    <title>Learning Web Development - HTML Basics Tutorial</title>
+    
+    <!-- Basic Styling for Better Presentation -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-radius: 5px;
+        }
+        
+        main {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        nav li {
+            display: inline;
+            margin-right: 20px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        section {
+            margin-bottom: 2rem;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+            border-radius: 5px;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header with site branding and navigation -->
+    <header>
+        <h1>Web Development Learning Hub</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#tutorials">Tutorials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main>
+        <!-- Hero section -->
+        <section id="home" aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">Welcome to HTML Learning</h2>
+            <p>This page demonstrates proper HTML5 structure, accessibility features, and SEO best practices. Perfect for beginners learning web development!</p>
+            
+            <!-- Image with proper accessibility -->
+            <figure>
+                <img src="https://via.placeholder.com/600x300/4CAF50/white?text=HTML5+Learning" 
+                     alt="HTML5 logo with learning text overlay" 
+                     width="600" 
+                     height="300">
+                <figcaption>HTML5 provides semantic structure for modern web pages</figcaption>
+            </figure>
+        </section>
+
+        <!-- About section -->
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About This Page</h2>
+            <p>This HTML document showcases several important web development concepts:</p>
+            
+            <h3>HTML5 Semantic Elements Used</h3>
+            <ul>
+                <li><strong>&lt;header&gt;</strong> - Contains site branding and navigation</li>
+                <li><strong>&lt;nav&gt;</strong> - Navigation menu with accessibility labels</li>
+                <li><strong>&lt;main&gt;</strong> - Primary content area</li>
+                <li><strong>&lt;section&gt;</strong> - Distinct content sections</li>
+                <li><strong>&lt;article&gt;</strong> - Self-contained content pieces</li>
+                <li><strong>&lt;aside&gt;</strong> - Supplementary content</li>
+                <li><strong>&lt;footer&gt;</strong> - Page footer information</li>
+            </ul>
+        </section>
+
+        <!-- Tutorial content -->
+        <section id="tutorials" aria-labelledby="tutorials-heading">
+            <h2 id="tutorials-heading">Learning Resources</h2>
+            
+            <article>
+                <h3>HTML Basics</h3>
+                <p>HTML (HyperText Markup Language) is the foundation of web pages. It uses tags to structure content and provide meaning to different elements.</p>
+                
+                <h4>Essential HTML Tags</h4>
+                <table>
+                    <caption>Common HTML tags and their purposes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Tag</th>
+                            <th scope="col">Purpose</th>
+                            <th scope="col">Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>&lt;h1&gt; to &lt;h6&gt;</td>
+                            <td>Headings</td>
+                            <td>&lt;h1&gt;Main Title&lt;/h1&gt;</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;p&gt;</td>
+                            <td>Paragraphs</td>
+                            <td>&lt;p&gt;Text content&lt;/p&gt;</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;a&gt;</td>
+                            <td>Links</td>
+                            <td>&lt;a href="url"&gt;Link text&lt;/a&gt;</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;img&gt;</td>
+                            <td>Images</td>
+                            <td>&lt;img src="image.jpg" alt="Description"&gt;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <article>
+                <h3>Accessibility Features</h3>
+                <p>This page includes several accessibility enhancements:</p>
+                <ul>
+                    <li>Proper heading hierarchy (h1 → h2 → h3 → h4)</li>
+                    <li>Alt text for images</li>
+                    <li>ARIA labels for navigation</li>
+                    <li>Table headers with scope attributes</li>
+                    <li>Semantic HTML elements</li>
+                    <li>Sufficient color contrast</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Sidebar content -->
+        <aside aria-labelledby="tips-heading">
+            <h3 id="tips-heading">Quick Tips</h3>
+            <blockquote cite="https://www.w3.org/standards/webdesign/accessibility">
+                <p>"The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect."</p>
+                <footer>— Tim Berners-Lee, W3C Director and inventor of the World Wide Web</footer>
+            </blockquote>
+            
+            <details>
+                <summary>Click for HTML Validation Tips</summary>
+                <p>Always validate your HTML using the W3C Markup Validator. This helps catch errors and ensures your code follows web standards.</p>
+            </details>
+        </aside>
+    </main>
+
+    <!-- Contact section -->
+    <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get in Touch</h2>
+        <address>
+            <p>For questions about web development:</p>
+            <p>Email: <a href="mailto:learn@example.com">learn@example.com</a></p>
+            <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+        </address>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Web Development Learning Hub. Built with semantic HTML5 for accessibility and SEO.</p>
+        <p><small>This is a learning example demonstrating HTML best practices.</small></p>
+    </footer>
+</body>
+</html>
